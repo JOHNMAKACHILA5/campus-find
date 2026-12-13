@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+venv/
+env/
+.venv/
+pink/
+care/
+property/
+
+# Private settings
+.env
+.env.*
+!.env.example
+
+# Django uploaded files and generated files
+media/
+staticfiles/
+
+# React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
